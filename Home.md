@@ -18,4 +18,6 @@ SCP dont grant permission when SCP is enabled there is an implicit default deny 
 SCP is a deny list architecture - User need to add any restriction example Deny S3 --Deny S3 API Access
 Priority Rule is Deny --> Allow ---> Deny
 Anything explicitly allowed in an SCP is a service which can have access granted to identities with in that account unless there is an explicit deny. Explicit deny always wins. 
-To add allow list it is two part architecture 1) Remove AWS full access policy whihc means only default implicit default deny in place and active and add any service in the policy 
+To add allow list it is two part architecture 1) Remove AWS full access policy whihc means only default implicit default deny in place and active and add any service in a new policy
+
+ 
